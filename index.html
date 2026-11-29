@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>The Human in the Room</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+
+  <!-- ============ HEADER ============ -->
+  <header class="top">
+    <div>
+      <h1>The Human in the Room</h1>
+      <p class="sub">An interactive story where physicians become the storytellers</p>
+    </div>
+    <nav>
+      <a href="#about">Behind the story</a>
+      <a href="#start">Start over</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- =====================================================
+         HOW THIS WORKS
+         Each scene is a <section> with an id.
+         A choice is a link to another scene's id, e.g. href="#open".
+         Only the scene you linked to is shown (see style.css).
+         ===================================================== -->
+
+    <!-- ============ SCENE: start ============ -->
+    <section class="scene" id="start">
+      <div class="story">
+        <p class="eyebrow">9:40 a.m.</p>
+        <h2>Exam Room 3</h2>
+        <p>Marisol Reyes is fifty-two. Her chart lists type 2 diabetes, high blood pressure, and a three-month follow-up. Her A1C came back at 9.8, up from 8.6 in the spring.</p>
+        <p>You have a fifteen-minute slot. Three more patients are in the waiting room, and one of them has already asked the front desk how much longer.</p>
+        <p>She sits with her purse on her lap and her coat still on. When you ask about her metformin, she looks at the blood pressure cuff instead of at you.</p>
+        <p class="speech">“I’ve been trying,” she says. “It’s been hard lately.”</p>
+
+        <div class="choices">
+          <p class="label">What do you do?</p>
+          <a class="choice" href="#lecture">Remind her why the medication matters. <span class="cost">+2 min</span></a>
+          <a class="choice" href="#open">Ask what has made it hard. <span class="cost">+3 min</span></a>
+        </div>
+      </div>
+
+      <aside class="note">
+        <p class="kicker">Clinic note</p>
+        <p class="pt">REYES, MARISOL · 52 F</p>
+        <p class="visit">Diabetes follow-up · Exam Room 3</p>
+        <p class="k">Labs</p>
+        <ul><li>A1C 9.8% (prev 8.6%)</li></ul>
+        <p class="k">History</p>
+        <ul><li>Reports difficulty taking medication.</li></ul>
+      </aside>
+    </section>
+
+    <!-- ============ SCENE: lecture ============ -->
+    <section class="scene" id="lecture">
+      <div class="story">
+        <p class="eyebrow">The talk</p>
+        <h2>You’ve given this speech before</h2>
+        <p>You explain it the way you’ve explained it a hundred times. High blood sugar damages blood vessels: kidneys, eyes, feet. Her numbers are moving the wrong way, and the medicine only works if she takes it.</p>
+        <p>She nods at each point, as if she’s checking items off a list she already knows.</p>
+        <p class="speech">“I know what happens,” she says quietly. “I watched it happen.”</p>
+        <p>Then she buttons the top of her coat, as if the visit is already over.</p>
+
+        <div class="choices">
+          <p class="label">What do you do?</p>
+          <a class="choice" href="#end-efficient">Move on to the plan. <span class="cost">+3 min</span></a>
+          <a class="choice" href="#sister">Ask what she watched happen. <span class="cost">+4 min</span></a>
+        </div>
+      </div>
+
+      <aside class="note">
+        <p class="kicker">Clinic note</p>
+        <p class="pt">REYES, MARISOL · 52 F</p>
+        <p class="visit">Diabetes follow-up · Exam Room 3</p>
+        <p class="k">New in your note</p>
+        <p class="empty">Nothing new. You did most of the talking.</p>
+      </aside>
+    </section>
+
+    <!-- ============ SCENE: open ============ -->
+    <section class="scene" id="open">
+      <div class="story">
+        <p class="eyebrow">An open question</p>
+        <h2>“I’m not lazy”</h2>
+        <p>She lets out a breath.</p>
+        <p class="speech">“I switched to nights in August. Warehouse, ten to six-thirty. The metformin makes my stomach turn if I don’t eat, and I don’t eat on shift. So I skip it. Then I sleep through the second one.”</p>
+        <p>She says it fast, like she’s practiced it. Then she adds, “I’m not lazy.”</p>
+        <p>You hadn’t said she was. Someone has.</p>
+
+        <div class="choices">
+          <p class="label">What do you do?</p>
+          <a class="choice" href="#end-partial">Switch her to extended-release metformin and wrap up. <span class="cost">+2 min</span></a>
+          <a class="choice" href="#day">Ask her to walk you through a normal day. <span class="cost">+4 min</span></a>
+        </div>
+      </div>
+
+      <aside class="note">
+        <p class="kicker">Clinic note</p>
+        <p class="pt">REYES, MARISOL · 52 F</p>
+        <p class="visit">Diabetes follow-up · Exam Room 3</p>
+        <p class="k">New in your note</p>
+        <ul class="new">
+          <li>Started night shifts at a warehouse in August (10 p.m.–6:30 a.m.).</li>
+          <li>Metformin makes her nauseous without food. Skips doses on shift.</li>
+        </ul>
+      </aside>
+    </section>
+
+    <!-- ============ SCENE: day ============ -->
+    <section class="scene" id="day">
+      <div class="story">
+        <p class="eyebrow">Building the history</p>
+        <h2>A normal day</h2>
+        <p>She gets home at seven and sleeps until one. At three she picks up her grandson, Mateo, from school, because his mother works until eight. Then dinner, homework, a nap if she’s lucky, and back to the warehouse.</p>
+        <p class="speech">“And the pharmacy changed,” she says. “New insurance. The one they put me on is across town, and it closes at six.”</p>
+        <p>She shrugs. “So some months I run out.”</p>
+        <p>None of this is on her medication list.</p>
+
+        <div class="choices">
+          <p class="label">What do you do?</p>
+          <a class="choice" href="#insulin">Tell her it may be time to start insulin. <span class="cost">+2 min</span></a>
+          <a class="choice" href="#explanatory">Ask what she thinks is making her sugar go up. <span class="cost">+3 min</span></a>
+        </div>
+      </div>
+
+      <aside class="note">
+        <p class="kicker">Clinic note</p>
+        <p class="pt">REYES, MARISOL · 52 F</p>
+        <p class="visit">Diabetes follow-up · Exam Room 3</p>
+        <p class="k">New in your note</p>
+        <ul class="new">
+          <li>Looks after grandson Mateo every afternoon.</li>
+          <li>New insurance moved her pharmacy across town. It closes at 6. Runs out some months.</li>
+        </ul>
+      </aside>
+    </section>
+
+    <!-- ============ SCENE: insulin ============ -->
+    <section class="scene" id="insulin">
+      <div class="story">
+        <p class="eyebrow">Conflict</p>
+        <h2>The word changes the room</h2>
+        <p>She sits back and crosses her arms.</p>
+        <p class="speech">“No,” she says. “Not insulin.”</p>
+        <p>It’s the first thing she has said all visit without hesitating.</p>
+        <p>You feel the familiar pull to smooth this over. You have a script for insulin worries. It covers needles, weight gain, and low blood sugar.</p>
+
+        <div class="choices">
+          <p class="label">What do you do?</p>
+          <a class="choice" href="#end-conflict">Reassure her that insulin is safe and effective. <span class="cost">+2 min</span></a>
+          <a class="choice" href="#sister">Ask what insulin means to her. <span class="cost">+4 min</span></a>
+        </div>
+      </div>
+
+      <aside class="note">
+        <p class="kicker">Clinic note</p>
+        <p class="pt">REYES, MARISOL · 52 F</p>
+        <p class="visit">Diabetes follow-up · Exam Room 3</p>
+        <p class="k">New in your note</p>
+        <ul class="new"><li>Declines insulin. Reason unknown.</li></ul>
+      </aside>
+    </section>
+
+    <!-- ============ SCENE: explanatory ============ -->
+    <section class="scene" id="explanatory">
+      <div class="story">
+        <p class="eyebrow">Her explanation</p>
+        <h2>“Stress,” she says</h2>
+        <p>She thinks about it longer than you expect.</p>
+        <p class="speech">“Stress. Nights. Not sleeping right.” She turns her wedding ring. “My sister said the same thing. Rosa. Then they put her on the insulin, and after that it all went fast.”</p>
+
+        <div class="choices">
+          <p class="label">What do you do?</p>
+          <a class="choice" href="#sister">Ask about Rosa. <span class="cost">+3 min</span></a>
+        </div>
+      </div>
+
+      <aside class="note">
+        <p class="kicker">Clinic note</p>
+        <p class="pt">REYES, MARISOL · 52 F</p>
+        <p class="visit">Diabetes follow-up · Exam Room 3</p>
+        <p class="k">New in your note</p>
+        <ul class="new"><li>Believes stress and night shifts are raising her sugar.</li></ul>
+      </aside>
+    </section>
+
+    <!-- ============ SCENE: sister ============ -->
+    <section class="scene" id="sister">
+      <div class="story">
+        <p class="eyebrow">The story under the story</p>
+        <h2>Rosa</h2>
+        <p>Rosa was two years older. She started insulin in 2022. Within a year she had lost two toes on her left foot. She started dialysis that winter and died the next spring.</p>
+        <p class="speech">“Everything went bad after the insulin,” Marisol says. “That’s what I saw. So when my numbers go up, I think, that’s the road. And I don’t want to start walking on it.”</p>
+        <p>She isn’t refusing treatment. She’s refusing her sister’s ending.</p>
+
+        <div class="choices">
+          <p class="label">What do you do?</p>
+          <a class="choice" href="#end-corrected">Explain that insulin didn’t cause Rosa’s complications. <span class="cost">+3 min</span></a>
+          <a class="choice" href="#end-shared">Ask what matters most to her right now. <span class="cost">+3 min</span></a>
+        </div>
+      </div>
+
+      <aside class="note">
+        <p class="kicker">Clinic note</p>
+        <p class="pt">REYES, MARISOL · 52 F</p>
+        <p class="visit">Diabetes follow-up · Exam Room 3</p>
+        <p class="k">New in your note</p>
+        <ul class="new">
+          <li>Sister Rosa started insulin, then had an amputation and dialysis. Died 2023.</li>
+          <li>Believes insulin caused her sister’s decline.</li>
+        </ul>
+      </aside>
+    </section>
+
+    <!-- ============ ENDING: efficient ============ -->
+    <section class="scene" id="end-efficient">
+      <div class="story">
+        <p class="eyebrow">Ending</p>
+        <h2>Back on schedule</h2>
+        <p>You increase her metformin and print the instructions. You mention insulin if the next A1C is still high. She takes the paper, folds it twice, and thanks you.</p>
+        <p>You are back on schedule.</p>
+        <p>In March her A1C is 10.4. She cancels the follow-up after that, and a new line appears in her chart: “nonadherent.”</p>
+        <div class="reflection">The plan was right for the story you had. It was the wrong story.</div>
+        <div class="end-actions">
+          <a class="button" href="#start">Try a different path</a>
+          <a class="button ghost" href="#about">Behind the story</a>
+        </div>
+      </div>
+      <aside class="note">
+        <p class="kicker">Her full story</p>
+        <p class="pt">REYES, MARISOL · 52 F</p>
+        <p class="visit">Everything you could have learned</p>
+        <ul>
+          <li>Works night shifts at a warehouse.</li>
+          <li>Metformin makes her nauseous on an empty stomach.</li>
+          <li>Looks after her grandson Mateo every afternoon.</li>
+          <li>Her pharmacy is across town and closes at 6.</li>
+          <li>Her sister Rosa died after starting insulin.</li>
+          <li>She believes insulin caused it.</li>
+          <li>What matters most: being there for Mateo.</li>
+        </ul>
+        <div class="unknown">
+          <p class="k">No path uncovered this</p>
+          <ul><li>She hasn’t told anyone at work about her diabetes. She is afraid of losing the night shift, which pays $2 more an hour.</li></ul>
+        </div>
+      </aside>
+    </section>
+
+    <!-- ============ ENDING: partial ============ -->
+    <section class="scene" id="end-partial">
+      <div class="story">
+        <p class="eyebrow">Ending</p>
+        <h2>One problem solved</h2>
+        <p>You switch her to extended-release metformin, once a day, taken with whatever meal comes at the end of her shift. She looks relieved. “I can do that.”</p>
+        <p>It’s a good change. In March her A1C is 8.9.</p>
+        <p>In June it climbs again. When you bring up insulin, she doesn’t come back for four months.</p>
+        <div class="reflection">You fixed the problem she told you about. The one she was afraid to bring up was still there.</div>
+        <div class="end-actions">
+          <a class="button" href="#start">Try a different path</a>
+          <a class="button ghost" href="#about">Behind the story</a>
+        </div>
+      </div>
+      <aside class="note">
+        <p class="kicker">Her full story</p>
+        <p class="pt">REYES, MARISOL · 52 F</p>
+        <p class="visit">Everything you could have learned</p>
+        <ul>
+          <li>Works night shifts at a warehouse.</li>
+          <li>Metformin makes her nauseous on an empty stomach.</li>
+          <li>Looks after her grandson Mateo every afternoon.</li>
+          <li>Her pharmacy is across town and closes at 6.</li>
+          <li>Her sister Rosa died after starting insulin.</li>
+          <li>She believes insulin caused it.</li>
+          <li>What matters most: being there for Mateo.</li>
+        </ul>
+        <div class="unknown">
+          <p class="k">No path uncovered this</p>
+          <ul><li>She hasn’t told anyone at work about her diabetes. She is afraid of losing the night shift, which pays $2 more an hour.</li></ul>
+        </div>
+      </aside>
+    </section>
+
+    <!-- ============ ENDING: conflict ============ -->
+    <section class="scene" id="end-conflict">
+      <div class="story">
+        <p class="eyebrow">Ending</p>
+        <h2>“I’ll think about it”</h2>
+        <p>You tell her insulin is safe, that modern pens are easy to use, and that most patients wish they had started sooner. All of it is true.</p>
+        <p>She says she’ll think about it.</p>
+        <p>She doesn’t schedule the follow-up. Two months later, a metformin refill request comes in from a pharmacy across town.</p>
+        <div class="reflection">You treated her resistance as something to get past. It was the most important thing she said.</div>
+        <div class="end-actions">
+          <a class="button" href="#start">Try a different path</a>
+          <a class="button ghost" href="#about">Behind the story</a>
+        </div>
+      </div>
+      <aside class="note">
+        <p class="kicker">Her full story</p>
+        <p class="pt">REYES, MARISOL · 52 F</p>
+        <p class="visit">Everything you could have learned</p>
+        <ul>
+          <li>Works night shifts at a warehouse.</li>
+          <li>Metformin makes her nauseous on an empty stomach.</li>
+          <li>Looks after her grandson Mateo every afternoon.</li>
+          <li>Her pharmacy is across town and closes at 6.</li>
+          <li>Her sister Rosa died after starting insulin.</li>
+          <li>She believes insulin caused it.</li>
+          <li>What matters most: being there for Mateo.</li>
+        </ul>
+        <div class="unknown">
+          <p class="k">No path uncovered this</p>
+          <ul><li>She hasn’t told anyone at work about her diabetes. She is afraid of losing the night shift, which pays $2 more an hour.</li></ul>
+        </div>
+      </aside>
+    </section>
+
+    <!-- ============ ENDING: corrected ============ -->
+    <section class="scene" id="end-corrected">
+      <div class="story">
+        <p class="eyebrow">Ending</p>
+        <h2>Correct, and not enough</h2>
+        <p>You explain that insulin didn’t damage Rosa’s kidneys or her foot. Years of high blood sugar did, and the insulin came late, after the damage was done. You say it carefully, and it’s accurate.</p>
+        <p>Marisol listens. Then she says, “That’s what her doctor said too.”</p>
+        <p>She agrees to see the diabetes educator. She doesn’t agree to insulin. But she comes back.</p>
+        <div class="reflection">You corrected her story without asking what she wanted from it. Knowing the facts isn’t the same as knowing the person.</div>
+        <div class="end-actions">
+          <a class="button" href="#start">Try a different path</a>
+          <a class="button ghost" href="#about">Behind the story</a>
+        </div>
+      </div>
+      <aside class="note">
+        <p class="kicker">Her full story</p>
+        <p class="pt">REYES, MARISOL · 52 F</p>
+        <p class="visit">Everything you could have learned</p>
+        <ul>
+          <li>Works night shifts at a warehouse.</li>
+          <li>Metformin makes her nauseous on an empty stomach.</li>
+          <li>Looks after her grandson Mateo every afternoon.</li>
+          <li>Her pharmacy is across town and closes at 6.</li>
+          <li>Her sister Rosa died after starting insulin.</li>
+          <li>She believes insulin caused it.</li>
+          <li>What matters most: being there for Mateo.</li>
+        </ul>
+        <div class="unknown">
+          <p class="k">No path uncovered this</p>
+          <ul><li>She hasn’t told anyone at work about her diabetes. She is afraid of losing the night shift, which pays $2 more an hour.</li></ul>
+        </div>
+      </aside>
+    </section>
+
+    <!-- ============ ENDING: shared ============ -->
+    <section class="scene" id="end-shared">
+      <div class="story">
+        <p class="eyebrow">Ending</p>
+        <h2>A second draft</h2>
+        <p>She doesn’t answer right away.</p>
+        <p class="speech">“Mateo,” she says. “I want to be there when he graduates. Eighth grade, then high school. I want to be there for the things Rosa missed.”</p>
+        <p>So you build the plan around that: extended-release metformin with her end-of-shift meal, a mail-order pharmacy so she stops running out, and a visit with the diabetes educator. You also promise that if insulin comes up, it will be her decision, made with real numbers. It isn’t a road anyone will push her onto.</p>
+        <p>The patient in the waiting room complains to the front desk.</p>
+        <p>In March her A1C is 8.1. She brings a photo of Mateo’s science fair project to show you.</p>
+        <div class="reflection">She came in with a first draft. You revised it together.</div>
+        <div class="end-actions">
+          <a class="button" href="#start">Try a different path</a>
+          <a class="button ghost" href="#about">Behind the story</a>
+        </div>
+      </div>
+      <aside class="note">
+        <p class="kicker">Her full story</p>
+        <p class="pt">REYES, MARISOL · 52 F</p>
+        <p class="visit">Everything you could have learned</p>
+        <ul>
+          <li>Works night shifts at a warehouse.</li>
+          <li>Metformin makes her nauseous on an empty stomach.</li>
+          <li>Looks after her grandson Mateo every afternoon.</li>
+          <li>Her pharmacy is across town and closes at 6.</li>
+          <li>Her sister Rosa died after starting insulin.</li>
+          <li>She believes insulin caused it.</li>
+          <li>What matters most: being there for Mateo.</li>
+        </ul>
+        <div class="unknown">
+          <p class="k">No path uncovered this</p>
+          <ul><li>She hasn’t told anyone at work about her diabetes. She is afraid of losing the night shift, which pays $2 more an hour.</li></ul>
+        </div>
+      </aside>
+    </section>
+
+    <!-- ============ BEHIND THE STORY ============ -->
+    <section class="about" id="about">
+      <h2>Behind the story</h2>
+      <p class="lede">How this story uses the course readings.</p>
+
+      <section>
+        <h3>The patient’s story as a first draft</h3>
+        <p class="src">Jay Baruch</p>
+        <p>Baruch argues that patients often tell their stories like first drafts. Their stories are incomplete, out of order, or focused on the wrong thing, and the clinician has to work like an editor. Marisol’s opening line, “I’ve been trying, but it’s been hard lately,” is that first draft. The clinic note beside the story only fills in with details the reader actually draws out.</p>
+        <p>Baruch also contrasts taking a history with building one. The fastest paths follow the standard checklist and finish on time. The paths that build a history follow clues, such as “I watched it happen” or her refusal of insulin, and find the story underneath.</p>
+        <p>His model of character, conflict, and desire shapes the insulin scene. Her refusal is the conflict, and asking about it reveals what she wants. As Baruch warns, good medicine doesn’t work when you’re working from the wrong story.</p>
+        <p class="cite-label">Works cited</p>
+        <p class="cite">Baruch, Jay M. “Creative Writing as a Medical Instrument.” <em>Journal of Medical Humanities</em>, vol. 34, no. 4, 2013, pp. 459–69.</p>
+      </section>
+
+      <section>
+        <h3>Explanatory models and what matters most</h3>
+        <p class="src">Arthur Kleinman &amp; Peter Benson</p>
+        <p>Several choices come from the explanatory-model questions: what the patient thinks is causing her illness, what she fears, and what matters most to her. Asking “What do you think is making your sugar go up?” leads to Rosa. Asking “What matters most to you right now?” leads to Mateo.</p>
+        <p>Kleinman and Benson criticize cultural competency when it turns into a checklist. That’s why no ending is labeled correct and there is no game over. Each path follows a believable clinical choice and shows what it cost.</p>
+        <p class="cite-label">Works cited</p>
+        <p class="cite">Kleinman, Arthur, and Peter Benson. “Anthropology in the Clinic: The Problem of Cultural Competency and How to Fix It.” <em>PLoS Medicine</em>, vol. 3, no. 10, 2006, e294.</p>
+      </section>
+
+      <section>
+        <h3>Narrative humility</h3>
+        <p class="src">Sayantani DasGupta</p>
+        <p>DasGupta’s narrative humility is the idea that we never fully master another person’s story. The “Correct, and not enough” ending shows this. The clinician is right about the medicine and still misses what the patient needs.</p>
+        <p>Every ending also reveals one detail that no path uncovers. Even the best visit leaves part of the story untold.</p>
+        <p class="cite-label">Works cited</p>
+        <p class="cite">DasGupta, Sayantani. “Narrative Humility.” <em>The Lancet</em>, vol. 371, no. 9617, 2008, pp. 980–81.</p>
+      </section>
+
+      <div class="end-actions">
+        <a class="button" href="#start">Back to the story</a>
+      </div>
+    </section>
+
+  </main>
+</div>
+</body>
+</html>
