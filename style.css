@@ -205,7 +205,7 @@ main:not(:has(:target)) #start { display: grid; }
 }
 .about .lede { font-family: var(--serif); font-size: 1.15rem; color: var(--muted); margin: 0 0 28px; }
 .about section { padding: 20px 0; border-top: 1px solid var(--line); }
-.about h3 { font-family: var(--serif); font-weight: 600; font-size: 1.3rem; margin: 0 0 4px; text-wrap: balance; }
+.about h3 { font-family: var(--serif); font-weight: 600; font-size: 1.3rem; margin: 0 0 4px;}
 .about .src { font: 400 .78rem var(--mono); color: var(--muted); margin: 0 0 12px; }
 .about p { font-family: var(--serif); font-size: 1.08rem; line-height: 1.65; margin: 0 0 .8em; }
 
